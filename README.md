@@ -3,7 +3,7 @@
 # Hi, I'm Sai Thanush 👋
 
 <a href="https://github.com/i-thanush">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+Amazon+(AWS+infrastructure);Backend+services+in+Java%2C+Python+and+TypeScript;Cloud+infrastructure+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform;Building+with+the+Claude+API" alt="Typing intro: Software Engineer at Amazon, backend and cloud infrastructure" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+Amazon+(AWS+infrastructure);Backend+services+in+Java%2C+Python+and+TypeScript;Cloud+infrastructure+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform;Reliable+APIs+with+SLOs+you+can+measure" alt="Typing intro: Software Engineer at Amazon, backend and cloud infrastructure" />
 </a>
 
 <p>
@@ -58,10 +58,9 @@ infrastructure and the automation that lets engineering teams ship faster and ru
 <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog" />
 <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6" />
 
-**Data & AI**<br/>
+**Data**<br/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
 
 ### 📌 Featured projects
 
@@ -69,14 +68,14 @@ infrastructure and the automation that lets engineering teams ship faster and ru
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/i-thanush/dora-metrics-service">dora-metrics-service</a></h4>
-      REST API that reports the four DORA metrics and uses <b>Claude Opus 5.5</b> to write
+      REST API that reports the four DORA metrics and uses an <b>LLM</b> to write
       release-health briefs. SQLite or PostgreSQL with safe multi-replica migrations, SLOs enforced
       by a k6 load test in CI (p95 ≈ 4 ms), Kubernetes and Terraform for ECS Fargate + RDS.
       <br/><br/>
       <a href="https://github.com/i-thanush/dora-metrics-service/actions/workflows/ci.yml"><img src="https://github.com/i-thanush/dora-metrics-service/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
       <br/>
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square" alt="Python" />
-      <img src="https://img.shields.io/badge/-Claude_API-D97757?style=flat-square" alt="Claude API" />
+      <img src="https://img.shields.io/badge/-LLM_API-6E7681?style=flat-square" alt="LLM API" />
       <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/-Terraform-844FBA?style=flat-square" alt="Terraform" />
     </td>
