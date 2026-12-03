@@ -106,10 +106,14 @@ infrastructure and the automation that lets engineering teams ship faster and ru
 ### 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=i-thanush&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub stats for i-thanush" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-thanush&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
+  <img src="profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub contribution summary" width="100%" />
+  <br/>
+  <img src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" height="170" />
+  <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages" height="170" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=i-thanush&hide_border=true&theme=github-dark-blue" alt="GitHub contribution streak" />
+  <br/>
+  <sub>Stats cards are regenerated daily by a GitHub Actions workflow in this repo.</sub>
 </div>
 
 ---
